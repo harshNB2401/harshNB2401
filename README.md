@@ -36,14 +36,32 @@
 
 ### 🛠️ Tech Stack
 
+---
+
+### 🛠️ Tech Stack
+
 **Languages & Databases:**
 ![Python](https://shields.io)
 ![Java](https://shields.io)
 ![SQL](https://shields.io)
+![SQLite](https://shields.io)
 
-**AI, Security & Backend:**
-![Spring Boot](https://shields.io)
+**Cybersecurity & Log Analysis:**
+![ELK Stack](https://shields.io)
+![Elasticsearch](https://shields.io)
+![Kibana](https://shields.io)
+![VAPT](https://shields.io)
+
+**AI, Automation & Data:**
+![Selenium](https://shields.io)
 ![Machine Learning](https://shields.io)
+![Pandas](https://shields.io)
+![NumPy](https://shields.io)
+
+**Cloud, Backend & DevOps:**
+![AWS](https://shields.io)
+![Spring Boot](https://shields.io)
 ![Docker](https://shields.io)
 ![Linux](https://shields.io)
 ![Git](https://shields.io)
+
